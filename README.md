@@ -136,16 +136,6 @@ As Design Team Lead at Software Development Club MVJCE, I've created:
 - AI & ML Workshop at IISc Bangalore (2024)
 - Hack4Change'24 Qualifier - Google & Hack2Skill (2024)
 
-## 📊 Weekly Development Breakdown
-
-text
-React        ██████████████░░░░░  65%
-JavaScript   ████████░░░░░░░░░░░  40%
-CSS          ██████░░░░░░░░░░░░░  30%
-HTML         ████░░░░░░░░░░░░░░░  20%
-Python       ███░░░░░░░░░░░░░░░░  15%
-
-
 ## 🤝 Connect With Me
 
 <div align="center">
