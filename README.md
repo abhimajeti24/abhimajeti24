@@ -1,167 +1,41 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=40&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&height=70&lines=Hi+there%F0%9F%91%8B;I'm+Abhinav+Lakshmi+Majeti;Front-End+Developer;UI%2FUX+Enthusiast;Creative+Coder" alt="Typing SVG" />
-</h1>
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Abhinav Majeti, full-stack developer in Bangalore. A race circuit whose layout spells Abhi, with car number 24 lapping it.">
+</picture>
+</p>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Developer%20|%20Designer%20|%20Creator&fontSize=40&fontAlignY=35&animation=fadeIn&fontColor=FFFFFF" width="100%" alt="Header" />
-</div>
+I'm a full-stack developer. I take features all the way through, from the database schema to the last animation. Most of my work is in TypeScript, with React and Next.js in front and Node.js and PostgreSQL behind. Lately I've been building AI agents, and the tests that show whether they can be trusted.
 
-<div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abhinav-majeti-b13231241/)
-  [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:abhinavlakshmimajeti@gmail.com)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-Website-green?style=for-the-badge&logo=react)](https://github.com/abhimajeti24)
-  
-</div>
+At work I build web and mobile products at [DevIt International](https://www.devitinternational.com). Two of them are [Duebox](https://www.duebox.in), which handles fees and attendance for tuition centres, and [karao](https://karao.in), where verified Taskers in Bangalore stand in queues and check on flats for you.
 
-## 💫 About Me
+<a href="https://www.linkedin.com/in/abhinav-majeti-b13231241/"><img src="assets/linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:abhinavlakshmimajeti@gmail.com"><img src="assets/email.svg" height="44" alt="Email"></a>
 
-<div align="center">
-  <img align="right" width="400" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" alt="Coding Gif" />
-</div>
+## In the garage
 
-yaml
-name: Abhinav Lakshmi Majeti
-located_in: Bangalore, Karnataka, India
-education: ["BE with Honors - MVJ College of Engineering"]
-current_focus: "Building beautiful & functional web interfaces"
+Every car opens its repo.
 
-fields_of_interests: [
-  "Frontend Development", 
-  "UI/UX Design", 
-  "Mobile App Development",
-  "Creative Coding",
-  "Cloud Technologies"
-]
+<a href="https://github.com/abhimajeti24/shepley-refund-agent"><picture><source media="(max-width: 600px)" srcset="assets/shepley-mobile.svg"><img src="assets/shepley.svg" width="100%" align="top" alt="Shepley, building now. Agents that work refund requests for online shops, and stop to ask a person when the policy runs out. TypeScript, Next.js, Postgres, Claude."></picture></a><a href="https://github.com/abhimajeti24/Sweety"><picture><source media="(max-width: 600px)" srcset="assets/sweety-mobile.svg"><img src="assets/sweety.svg" width="100%" align="top" alt="Sweety, 2026. Blood glucose tracker with daily and monthly reports, plus a read-only view for doctors. React, Express, Postgres, Redis."></picture></a><a href="https://github.com/abhimajeti24/Strata"><picture><source media="(max-width: 600px)" srcset="assets/strata-mobile.svg"><img src="assets/strata.svg" width="100%" align="top" alt="Strata, 2026. Site for a fictional architecture studio. The 3D house comes apart piece by piece as you scroll. Next.js, React Three Fiber, GSAP."></picture></a><a href="https://github.com/abhimajeti24/AwesomeGame"><picture><source media="(max-width: 600px)" srcset="assets/linkup-mobile.svg"><img src="assets/linkup.svg" width="100%" align="top" alt="LinkUp, 2026. Real-time games for long-distance couples, played together in a shared room. Next.js, Socket.IO, Redis, Prisma."></picture></a><a href="https://github.com/abhimajeti24/Wanderlust-wingman"><picture><source media="(max-width: 600px)" srcset="assets/wander-mobile.svg"><img src="assets/wander.svg" width="100%" align="top" alt="Wanderlust Wingman, 2025. Travel app that writes your itinerary with Gemini. Built as a team. React Native, Expo, Firebase."></picture></a><a href="https://github.com/abhimajeti24/CodeChoreo"><picture><source media="(max-width: 600px)" srcset="assets/choreo-mobile.svg"><img src="assets/choreo.svg" width="100%" align="top" alt="CodeChoreo, 2025. Code editor where everyone in the room types at once, with chat and an AI assistant. Built as a team. React, Socket.IO, Express, GPT-4o."></picture></a>
 
-currently_learning: ["Next.js", "TypeScript", "AWS"]
+**Shepley, on the clock.** On 30 cases it had never seen, run four times each, 119 of 120 runs ended right and nothing unsafe was carried out. [See the full score](https://github.com/abhimajeti24/shepley-refund-agent/blob/main/evals/README.md), mistakes included.
 
-hobbies: ["Design", "Photography", "Music", "Gaming"]
+## Under the bonnet
 
-fun_fact: "I've designed over 50 creative assets for events and publications!"
+<table>
+  <tr><td><b>Interfaces</b></td><td>TypeScript, React, Next.js, Tailwind CSS, GSAP, Three.js, React Native</td></tr>
+  <tr><td><b>Servers and data</b></td><td>Node.js, Express, PostgreSQL, Drizzle, Prisma, Redis, Socket.IO</td></tr>
+  <tr><td><b>AI</b></td><td>Claude, GPT-4o and Gemini APIs, agents, RAG, MCP, evals</td></tr>
+  <tr><td><b>Testing and shipping</b></td><td>Vitest, Playwright, Docker, GitHub Actions, Vercel</td></tr>
+</table>
 
+## Background
 
-## 🚀 My Tech Arsenal
+- B.E. in Computer Science with Honours, MVJ College of Engineering, 2025
+- Design lead at the college's Software Development Club, with 50+ posters, covers and brand pieces
+- Ideathon finalist at IIIT Vadodara and Hack4Change qualifier, 2024
+- Six Anthropic Academy certifications, plus AWS Academy Introduction to Cloud
 
-<div align="center">
-  <table>
-    <tr>
-      <td valign="top" width="33%">
-        <h3 align="center">Frontend</h3>
-        <div align="center">  
-          <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,styledcomponents" />
-        </div>
-      </td>
-      <td valign="top" width="33%">
-        <h3 align="center">Backend & Database</h3>
-        <div align="center">
-          <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" />
-        </div>
-      </td>
-      <td valign="top" width="33%">
-        <h3 align="center">Tools & Languages</h3>
-        <div align="center">
-          <img src="https://skillicons.dev/icons?i=c,cpp,py,java,git,figma,ps,vscode" />
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
+<br>
 
-## 🔥 GitHub Stats & Activity
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=abhimajeti24&show_icons=true&theme=material-palenight&include_all_commits=true&count_private=true&hide_border=true" alt="abhimajeti24's github stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhimajeti24&layout=compact&theme=material-palenight&hide_border=true" alt="abhimajeti24's github top languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abhimajeti24&theme=material-palenight&hide_border=true" alt="abhimajeti24's streak" />
-</div>
-
-<h1 align="center"> 🏆 Flagship Projects</h1>
-
-<div align="center">
-  <a href="https://github.com/abhimajeti24/CodeChoreo">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhimajeti24&repo=CodeChoreo&theme=material-palenight&hide_border=true" alt="CodeChoreo" />
-  </a>
-  <a href="https://github.com/abhimajeti24/WanderlustWingman">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhimajeti24&repo=WanderlustWingman&theme=material-palenight&hide_border=true" alt="WanderlustWingman" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/abhimajeti24/ratings-review-system">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhimajeti24&repo=ratings-review-system&theme=material-palenight&hide_border=true" alt="Rating and Review System" />
-  </a>
-  <a href="https://github.com/abhimajeti24/voice-assistant">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=abhimajeti24&repo=voice-assistant&theme=material-palenight&hide_border=true" alt="Voice Assistant" />
-  </a>
-</div>
-
-## 🎨 My Design Journey
-
-<div align="center">
-  <img width="90%" src="https://cdn.dribbble.com/userupload/12159888/file/original-89bc9ffab48bfb433e9d71c256f3dd0b.gif" alt="Design Journey" />
-</div>
-
-As Design Team Lead at Software Development Club MVJCE, I've created:
-- Event posters & promotional materials
-- Magazine covers & article layouts
-- UI/UX prototypes for web applications
-- Brand identities for college events
-
-## 🌱 What I'm Diving Into
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=aws,ts,nextjs,figma,threejs" />
-</div>
-
-- Advanced React patterns & performance optimization
-- Cloud computing & serverless architecture
-- UI/UX animation techniques
-- Mobile app development with React Native
-
-## 🎓 Certifications & Achievements
-
-<div align="center">
-  <img width="80%" src="https://github-profile-trophy.vercel.app/?username=abhimajeti24&theme=nord&column=4&margin-w=15&margin-h=15" alt="abhimajeti24" />
-</div>
-
-- AWS Academy Introduction to Cloud (2024)
-- IDEATHON Finalist - IIIT Vadodara (2024)
-- SEED Hackathon Participant (2024)
-- AI & ML Workshop at IISc Bangalore (2024)
-- Hack4Change'24 Qualifier - Google & Hack2Skill (2024)
-
-## 🤝 Connect With Me
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/abhinav-majeti-b13231241">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:abhinavlakshmimajeti@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/abhimajeti24">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="Footer" />
-</div>
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/abhimajeti24/count.svg" alt="Visitor Count" />
-</div>
-
-<!--
-*Note:* To use this README for your GitHub profile:
-1. Create a new repository with the same name as your GitHub username (ex: abhimajeti24)
-2. Add this content as README.md in that repository
-3. Update usernames and repository names throughout
-4. Customize any sections you wish to change
--->
+<a href="mailto:abhinavlakshmimajeti@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/finish-mobile.svg"><img src="assets/finish.svg" width="100%" alt="Got an interesting problem? Write to me."></picture></a>
